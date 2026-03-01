@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Novel Quotes</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: 'Georgia', serif;
+        }
+
+        body{
+            background-color:#f5efe6;
+        }
+
+        /* NAVBAR */
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 80px;
+            background-color:#222;
+            color:white;
+        }
+
+        .logo{
+            font-size:28px;
+            font-weight:bold;
+            letter-spacing:2px;
+        }
+
+        .menu{
+            display:flex;
+            gap:40px;
+        }
+
+        .menu a{
+            text-decoration:none;
+            color:white;
+        }
+
+        .menu a:hover{
+            color:#f4c430;
+        }
+
+        /* QUOTE SECTION */
+        .gallery{
+            padding:60px 80px;
+            display:flex;              /* X-axis layout */
+            justify-content:space-between;
+            align-items:center;
+            gap:40px;
+        }
+
+        .card{
+            position:relative;
+            height:350px;
+            width:30%;
+            padding:30px;
+            font-size:38px;
+            display:flex;
+            align-items:flex-start;
+        }
+
+        /* Background colors */
+        .green{ background:#a9b79c; }
+        .purple{ background:#7e758f; }
+        .blue{ background:#7f99b2; }
+
+        /* Flower image */
+        .card img{
+            position:absolute;
+            bottom:20px;
+            right:20px;
+            height:120px;
+        }
+
+        /* Responsive (mobile) */
+        @media(max-width:900px){
+            .gallery{
+                flex-direction:column;  /* stack vertically on mobile */
+            }
+
+            .card{
+                width:80%;
+            }
+        }
+        
+            
+        
+
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">NOVEL</div>
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">Quotes</a>
+        <a href="#">Inspiration</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<div class="photoblock">
+
+    <div class="card green">
+        <div>be<br>grateful.</div>
+        <img src="./img1.png">
+    </div>
+
+    <div class="card purple">
+        <div>be<br>humble.</div>
+        <img src="./img2.png" >
+    </div>
+
+    <div class="card blue">
+        <div>be<br>kind.</div>
+        <img src="./img3.png">
+    </div>
+
+</div>
+
+</body>
+</html>

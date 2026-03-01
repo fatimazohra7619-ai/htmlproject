@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiple Navbars</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background-color:white;
+        }
+
+        nav{
+            display:flex;
+            justify-content: space-between;
+            align-items:center;
+            padding:20px 60px;
+            margin:20px;
+            border-radius:6px;
+        }
+
+        .brand{
+            font-size:24px;
+            font-weight:bold;
+        }
+
+        .menu{
+            display:flex;
+            gap:40px;
+            align-items:center;
+        }
+
+        .menu a{
+            text-decoration:none;
+            color:inherit;
+            font-weight:500;
+        }
+
+        .search-box{
+            display:flex;
+            gap:15px;
+            align-items:center;
+        }
+
+        .search-box input{
+            padding:8px 15px;
+            border-radius:6px;
+            border:none;
+            outline:none;
+        }
+
+        .search-box button{
+            padding:8px 20px;
+            border-radius:6px;
+            cursor:pointer;
+        }
+
+        /* -------- NAV 1 (Black) -------- */
+
+        #nav1{
+            background-color:black;
+            color:white;
+        }
+
+        #nav1 input{
+            background-color:white;
+        }
+
+        #nav1 button{
+            background-color:black;
+            color:white;
+            border:1px solid white;
+        }
+
+        /* -------- NAV 2 (Blue Gradient) -------- */
+
+        #nav2{
+            background: linear-gradient(to right, #1e5ed6, #3d8bff);
+            color:white;
+        }
+
+        #nav2 input{
+            background-color:#eee;
+        }
+
+        #nav2 button{
+            background-color:transparent;
+            border:1px solid white;
+            color:white;
+        }
+
+        /* -------- NAV 3 (Light Blue) -------- */
+
+        #nav3{
+            background-color:#cfd8e3;
+            color:black;
+        }
+
+        #nav3 input{
+            background-color:#f2f2f2;
+            border:1px solid #aaa;
+        }
+
+        #nav3 button{
+            background-color:#dce6f1;
+            border:1px solid #8aa4c0;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV 1 -->
+    <nav id="nav1">
+        <div class="brand">Brand</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </nav>
+
+
+    <!-- NAV 2 -->
+    <nav id="nav2">
+        <div class="brand">Brand</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </nav>
+
+
+    <!-- NAV 3 -->
+    <nav id="nav3">
+        <div class="brand">Brand</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </nav>
+
+</body>
+</html>
